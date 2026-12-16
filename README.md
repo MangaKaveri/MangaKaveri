@@ -1,16 +1,14 @@
-<!-- Profile Visitors -->
+# Hi there! 👋 I'm Kaveri Manga
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&size=30&pause=1000&color=2CB3F7&center=true&vCenter=true&width=650&height=70&lines=Aspiring+Java+Backend+Developer;Spring+Boot+%7C+Microservices;Apache+Kafka+%7C+Redis;Building+Scalable+Backend+Systems" alt="Typing SVG" />
+</h1>
+
+<h3 align="center">Computer Science & Engineering (Data Science) Student | Aspiring Software Engineer | Backend Development Enthusiast</h3>
+
 <div align="right">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=MangaKaveri.MangaKaveri&left_text=Profile%20Views" />
 </div>
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&size=35&pause=1000&color=2CB3F7&center=true&vCenter=true&width=600&height=70&lines=Hi+There+%F0%9F%91%8B;I'm+Kaveri+Manga!;Aspiring+Data+Analyst+%F0%9F%8C%9F;Tech+Explorer+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</h1>
-<h3 align="center">Computer Science & Engineering (Data Science) Student focused on building innovative tech solutions.</h3>
-<h3 align="center">💡 Innovating with code & 🎨creativity</h3>
-
 
 ---
 
@@ -18,155 +16,210 @@
 
 <div align="center">
   <a href="https://kaverimanga.lovable.app/">
-    <img src="https://img.shields.io/badge/My_Portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="portfolio"/>
+    <img src="https://img.shields.io/badge/My_Portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/mangakaveri">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://linktr.ee/MangaKaveri">
-     <img src="https://img.shields.io/badge/My_Linktree-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Linktree"/>
+    <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/>
   </a>
 </div>
 
 ---
 
 ## 🚀 About Me
-🎓 Final-year **Data Science student** at Vignan's Institute of Engineering for Women  
-💡 Passionate about **AI, Data Analytics, and Problem Solving**  
-🌱 Currently exploring **Deep Learning & ML models**  
-📚 Love **programming, reading, writing, and public speaking**  
-🤝 Member at Muskurahat Foundation (NGO)   
-🏆 Active participant in hackathons & impactful projects                                                                                                                     
-📫 How to reach me: <a href="mailto:mangakaveri05@gmail.com">mangakaveri05@gmail.com</a>                                                                                     
-😄 Pronouns: She/Her                                                                                                                                                         
-🤔 I'm looking for help with open-source contributions
+
+- 🎓 Final-year **B.Tech Computer Science & Engineering (Data Science)** student at Vignan's Institute of Engineering for Women.
+- 💻 Aspiring **Java Backend Developer / Software Engineer**.
+- ☕ Interested in Java, Spring Boot and Backend Application Development.
+- 🔗 Exploring Microservices Architecture and Event-Driven Systems.
+- 🚀 Working with Apache Kafka for asynchronous communication between microservices.
+- ⚡ Exploring Redis for caching, data management and application security.
+- 🔐 Learning application security using Spring Security, JWT and BCrypt.
+- 📊 Have a background in Data Science, Machine Learning and Data Analytics.
+- 🤝 Member at Muskurahat Foundation (NGO).
+- 🏆 Active participant in hackathons and technical projects.
+- 📫 Reach me at: **mangakaveri05@gmail.com**
 
 ---
 
-## 🛠 Skills
+## 🛠️ Technical Skills
 
-**Languages:** 
+### 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA-0A66C2?style=for-the-badge&logo=codeforces&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Data Science & Visualization:**
+### ☕ Backend Development
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Numpy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-005C5C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0099CC?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Google Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-**Databases:** 
+### 🔄 Distributed Systems & Messaging
+
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Concepts:**
+- Event-Driven Architecture
+- Kafka Producers and Consumers
+- Topics, Partitions and Consumer Groups
+- Offset Management
+- Kafka Authentication and ACLs
+- Redis Data Structures and Caching
+- Redis TTL and Expiration
+- Distributed Systems Fundamentals
+
+### 🔐 Application Security
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+
+- Spring Security
+- JWT Authentication
+- BCrypt Password Hashing
+- Role-Based Access Control (RBAC)
+- Refresh Token Management
+- Redis-Based Token Management
+- Kafka SASL Authentication and ACLs
+
+### 🗄️ Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Development & Tools:**  
+### 📊 Data Science & Analytics
 
-![VS Code](https://img.shields.io/badge/VSCode-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-005C5C?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🧰 Development Tools
+
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
-## 🧠 **Core Competencies**
+
+## 🚀 Featured Project
+
+### Autorox – Event-Driven Microservices Application
+
+**Technologies:** Java | Spring Boot | Apache Kafka | MySQL | Redis | Spring Security | JWT
+
+- Developed independent Order and Inventory microservices using Spring Boot.
+- Implemented asynchronous communication using Apache Kafka.
+- Used Kafka topics, partitions and consumer groups for event processing.
+- Implemented inventory stock validation and order processing.
+- Integrated Redis for caching and authentication-related operations.
+- Implemented application security using JWT authentication and BCrypt password hashing.
+- Configured Kafka authentication and Access Control Lists (ACLs).
+- Used MySQL for persistent data storage.
+- Tested REST APIs and security flows using Postman.
+
+---
+
+## 🧠 Core Competencies
+
 ```mermaid
 flowchart TD
-  %% Root
-  A[💻 Tech Skills]
+    A["💻 Technical Skills"]
 
-  %% AI/ML Engineering
-  subgraph B[🤖 AI/ML Engineering]
-    C[🧠 Deep Learning]
-    C --> D[🔥 PyTorch]
-    C --> E[🌐 TensorFlow]
-    C --> F[👁️ Computer Vision]
+    A --> B["☕ Backend Development"]
+    B --> C["Java"]
+    B --> D["Spring Boot"]
+    B --> E["REST APIs"]
+    B --> F["Microservices"]
 
-    G[📊 Machine Learning]
-    G --> H[🔬 Scikit-learn]
-    G --> I[🚀 Model Deployment]
-  end
-  A --> B
+    A --> G["🔄 Distributed Systems"]
+    G --> H["Apache Kafka"]
+    G --> I["Redis"]
+    G --> J["Event-Driven Architecture"]
 
-  %% Data Visualization
-  subgraph J[📊 Data Visualization]
-    K[📈 Power BI]
-    L[📊 Tableau]
-    M[📊 Excel]
-    N[☁️ Google Looker Studio]
-  end
-  A --> J
+    A --> K["🔐 Application Security"]
+    K --> L["Spring Security"]
+    K --> M["JWT Authentication"]
+    K --> N["BCrypt & Kafka ACLs"]
 
-  %% Development & DSA
-  subgraph O[⚙️ Development & DSA]
-    P[📝 Data Structures & Algorithms]
-    Q[🐍 Python Flask]
-    R[🔌 API Development]
-    S[🖥️ Git & VS Code]
-  end
-  A --> O
+    A --> O["📊 Data Science"]
+    O --> P["Python"]
+    O --> Q["Machine Learning"]
+    O --> R["Data Analytics"]
 
-  %% Web Development (UPDATED)
-  subgraph W[🌐 Web Development]
-    X[📄 HTML]
-    Y[🎨 CSS]
-    Z[⚡ JavaScript]
-    
-  end
-  A --> W
-
-  %% --- COLORS ---
-  style A fill:#1e293b,stroke:#ffffff,color:#ffffff
-
-  style B fill:#2563eb,stroke:#1e40af,color:#ffffff
-  style J fill:#16a34a,stroke:#065f46,color:#ffffff
-  style O fill:#f97316,stroke:#c2410c,color:#ffffff
-  style T fill:#9333ea,stroke:#581c87,color:#ffffff
-  style W fill:#06b6d4,stroke:#0369a1,color:#ffffff
-
+    A --> S["🗄️ Databases"]
+    S --> T["MySQL"]
+    S --> U["MongoDB"]
+    S --> V["SQLite"]
 ```
+
 ---
-## 📊 GitHub Stats  
+
+## 📊 GitHub Activity
 
 <div align="center">
-  
-  [![MangaKaveri's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MangaKaveri&theme=radical)](https://github.com/MangaKaveri)
 
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MangaKaveri&theme=radical" width="100%" alt="GitHub Activity Graph"/>
 
-  </div>
-
-  ## 📊 GitHub Stats  
-
-<div align="center">
-  
-  <!-- GitHub Stats + Streak Side by Side -->
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MangaKaveri&theme=radical&hide_border=false" height="150"/>
-  
- 
-  
 </div>
 
+## 🔥 GitHub Streak
 
+<div align="center">
 
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MangaKaveri&theme=radical&hide_border=false" height="170" alt="GitHub Streak"/>
 
-## 🏆 GitHub Trophies
-<img src="https://github-profile-trophy.vercel.app/api?username=MangaKaveri&theme=radical&column=8&margin-w=10&no-bg=false&row=1" height="100" alt="trophy graph">
-
-## ✨ Fun Fact
-⚡ *"I think I am funny 😄"*  
+</div>
 
 ---
 
-<div align="center"> Thank you for visiting! 😊 Feel free to connect.🌐<br> <sub>⭐ Follow me on GitHub if you found it interesting! ⭐</sub> <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" /> </div> ```
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+  <img src="https://github-profile-trophy.vercel.app/?username=MangaKaveri&theme=radical&column=7&margin-w=10&no-bg=false" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced Apache Kafka Concepts
+- Redis Advanced Features
+- Distributed Systems and Event-Driven Architecture
+- Microservices Security
+- Scalable Backend Application Development
+- Java and Spring Boot Best Practices
+
+---
+
+## ✨ Fun Fact
+
+⚡ *"I think I am funny 😄"*
+
+<div align="center">
+
+  **Thanks for visiting my profile! 😊**
+
+  Feel free to explore my repositories and connect with me.
+
+  ⭐ If you find my work interesting, consider following me!
+
+</div>
